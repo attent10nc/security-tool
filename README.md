@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/preview.gif" alt="security tool" width="100%">
+  <img src="docs/eye.gif" alt="security tool" width="100%">
 </p>
 
 <h1 align="center">security tool</h1>
@@ -77,16 +77,16 @@ import play; play.intro()
 
 ## Структура
 
-```
-security-tool.bat / .sh / .command   запуск
-menu.py, functions.py                меню и список пунктов
-scan.py, probe_unix.py               проверка
-tweaks*.py, engine.ps1, engine_unix.py, admin*.py   твики и откат
-clean*.py, net*.py, photo.py, guide.py, pack.py     остальные функции
-play.py, fx.py, screen_*.py, grid.py               анимация в консоли
-setup.ps1, setup.sh, find_python.bat               свой Python при первом запуске
-test_all.py                                          тесты без изменений в системе
-```
+| Файлы | Что внутри |
+|---|---|
+| `security-tool.bat`, `.sh`, `.command` | запуск |
+| `menu.py`, `functions.py` | меню и список пунктов |
+| `scan.py`, `probe_unix.py` | проверка |
+| `tweaks*.py`, `engine.ps1`, `engine_unix.py`, `admin*.py` | твики и откат |
+| `clean*.py`, `net*.py`, `photo.py`, `guide.py`, `pack.py` | остальные функции |
+| `play.py`, `fx.py`, `screen_*.py`, `grid.py` | анимация в консоли |
+| `setup.ps1`, `setup.sh`, `find_python.bat` | свой Python при первом запуске |
+| `test_all.py` | тесты без изменений в системе |
 
 Тесты: `python -X utf8 test_all.py`
 
